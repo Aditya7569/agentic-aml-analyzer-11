@@ -7,17 +7,6 @@ planning agent: it decides which analysis tools are actually needed for
 each question and runs only those, instead of a fixed sequential
 pipeline.
 
-> **v3 changelog:** the Streamlit frontend has been completely replaced
-> with a React + Vite + TailwindCSS + shadcn-style + Framer Motion +
-> Recharts dashboard (dark, professional, Sentinel/Palantir/Linear-style
-> theme). The Python AI pipeline — planner, context builder, executor,
-> rule engine, feature engineering, Isolation Forest, risk scoring,
-> explanation engine — is **untouched**, other than three small, additive,
-> read-only endpoints and two additive data fields added purely to feed
-> the new dashboard (see [What Changed on the Backend](#what-changed-on-the-backend-v3)).
-> Two real bugs from the old Streamlit UI are fixed in this rewrite — see
-> [Bugs Fixed in v3](#bugs-fixed-in-v3).
-
 ---
 
 ## Table of Contents
